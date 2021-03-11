@@ -2,7 +2,7 @@
 一个用于Windows和Mac的免费Git客户端。
 Sourcetree简化了如何与Git存储库进行交互，这样您就可以集中精力编写代码。通过Sourcetree的简单Git GUI可视化和管理存储库。
 官网下载地址：[Sourcetree | Free Git GUI for Mac and Windows](https://www.sourcetreeapp.com/)
-本文介绍的版本为sourcetree 3.4.3;
+本文介绍的版本为`Sourcetree 3.4.3`;
 # 二、使用方法
 ## 1、安装
 下载完成后，在安装SourceTree的过程中，需要通过账户登录，但注册或登录界面可能根本无法打开，导致软件无法正常安装。
